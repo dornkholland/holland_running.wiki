@@ -10,19 +10,20 @@ Here we have outlined the basic features to the *Holland Running* web applicatio
 - Videos have type of either:
     - Full length training run
     - Content Videos
-    - Live Zoom Recordings
+    - Live Zoom Recordings of classes
 
-## Events
-- Events will have full CRUD
-- Events consist of:
+## Class
+- Classes will have full CRUD
+- Classes consist of:
     - title
     - description
     - date posted/updated
     - date of event
-- Events will contain a live zoom link during an event
+- Classes will contain a live zoom link during a class
+
+## Membership
+- Premium content will require user to be a member
 
 ## Bonus Features
 #### Calendar
 - Calendar that shows upcoming events
-#### Membership
-- Premium content will require user to be a member
