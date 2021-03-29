@@ -23,6 +23,6 @@ Here we have outlined the basic features to the *Holland Running* web applicatio
 
 ## Bonus Features
 #### Calendar
-    - Calendar that shows upcoming events
+- Calendar that shows upcoming events
 #### Membership
-    - Premium content will require user to be a member
+- Premium content will require user to be a member
