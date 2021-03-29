@@ -21,8 +21,8 @@ Here we have outlined the basic features to the *Holland Running* web applicatio
     - date of event
 - Events will contain a live zoom link during an event
 
-Bonus Features
-- Calendar
+## Bonus Features
+#### Calendar
     - Calendar that shows upcoming events
-- Membership
+#### Membership
     - Premium content will require user to be a member
