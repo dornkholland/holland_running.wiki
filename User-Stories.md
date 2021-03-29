@@ -29,10 +29,13 @@ Here we outline our web application from the perspective of the user.  This webs
 - Logged in users
     - Can view upcoming classes/ past classes list, but will be redirected to subscription page when opening class details
 - Users with membership
-    - Can click a class to expand and view its details, including a live zoom link and final notes posted by website owner
+    - Can click a class to expand and view its details, with final notes posted after the class
+    - Can book a place in a class and set status to attending.  This will reveal a live zoom link at time of class 
+    - If booking is full then zoom link will not show.
 - Website Owner
     - Can create a class
     - Can update the status of the class
+    - Will be prompted to post final notes of a class
 
 ## Membership
 - Logged in users
