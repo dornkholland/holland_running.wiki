@@ -5,14 +5,14 @@ Here we have outlined the basic features to the *Holland Running* web applicatio
 - Users will be able to be created and logged into
 - Website Owner privileges can only be given via directly changing the database. 
 
-# Videos
+## Videos
 - Videos have full CRUD
 - Videos have type of either:
     - Full length training run
     - Content Videos
     - Live Zoom Recordings
 
-# Events
+## Events
 - Events will have full CRUD
 - Events consist of:
     - title
