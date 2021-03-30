@@ -1,4 +1,4 @@
-# Welcome to the *holland running* wiki page! 
+# Welcome to the *Holland Running* wiki page! 
 
 - [Home](./home)
 - [Database Schema](./database-schema)
